@@ -14,23 +14,8 @@ Trabajo en soporte TI desde noviembre de 2021 y desarrollo aplicaciones web comp
 
 ## Proyectos destacados
 
-### ⭐ LBdesk · Proyecto principal
-
-![En producción](https://img.shields.io/badge/En_producci%C3%B3n-F2B705?style=for-the-badge) ![Código privado](https://img.shields.io/badge/C%C3%B3digo-privado-14181C?style=for-the-badge)
-
-**Portal web para mesa de servicio:** reúne en un solo lugar la atención de usuarios y la gestión de tickets.
-
-- Búsqueda de usuarios en Active Directory.
-- Gestión de cuentas: desbloqueo, habilitación y deshabilitación.
-- Consulta y creación de tickets en GLPI.
-
-`Flask` `Active Directory` `GLPI`
-
-<a href="https://lmerikov.github.io/#proyectos"><img src="https://lmerikov.github.io/img/lbdesk-inicio.jpg" alt="Pantalla principal de LBdesk con datos ficticios" width="100%"></a>
-
-<sub>La captura usa datos ficticios.</sub>
-
----
+### [LBdesk](https://lmerikov.github.io/#proyectos) · En producción, código privado
+Portal web para mesa de servicio: busca usuarios en Active Directory y gestiona tickets de GLPI desde un solo lugar.
 
 ### [Nodara](https://nodara.danux.dev) · En producción, código privado
 Plataforma de educación para preparar la PAES.

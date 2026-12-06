@@ -47,6 +47,7 @@ Trabajo en soporte TI desde noviembre de 2021 y construyo aplicaciones completas
 | [**Postmortem.ai**](https://github.com/LMerikov/postmortem-ai) | Convierte logs en un postmortem estructurado (cronología, causa raíz, impacto y tareas) que se exporta a PDF o Markdown. Flask, React y Groq. | Código público |
 | [**Chatbot de soporte IA**](https://github.com/LMerikov/chatbot-soporte-ia) | Chatbot de soporte técnico con base de conocimiento propia, búsqueda difusa y caché. Flask y OpenAI. | Código público |
 | [**Nodara**](https://nodara.danux.dev) | Plataforma de educación para preparar la PAES. | En producción, código privado |
+| **LBdesk** | Portal web para mesa de servicio: busca usuarios en Active Directory y gestiona tickets de GLPI desde un solo lugar. Flask. | En producción, código privado |
 
 ## Formación
 

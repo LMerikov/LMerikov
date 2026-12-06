@@ -1,15 +1,37 @@
-# Hola, soy Luis Baltazar Merino 👋
+# Luis Baltazar Merino
 
-**Analista Programador Computacional · Soporte TI, desarrollo y ciberseguridad** · Santiago, Chile 🇨🇱
-
-Trabajo en soporte TI desde noviembre de 2021 y construyo aplicaciones completas con Python, Flask y React. Estoy abierto a trabajo remoto, híbrido o presencial en Santiago, y a proyectos freelance.
+**Analista Programador Computacional · Soporte TI, desarrollo y ciberseguridad**<br>
+Santiago, Chile 🇨🇱
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Contactar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-merino-261761253/)
 [![Mi web](https://img.shields.io/badge/Mi_web-lmerikov.github.io-14181C?style=for-the-badge&logo=githubpages&logoColor=white)](https://lmerikov.github.io)
 
----
+## Perfil profesional
 
-## Cuando programo, uso
+Trabajo en soporte TI desde noviembre de 2021 y desarrollo aplicaciones web completas con Python, Flask y React. Combino la experiencia atendiendo usuarios con el desarrollo de herramientas y con formación en ciberseguridad.
+
+**Disponibilidad:** trabajo remoto, híbrido o presencial en Santiago, y proyectos freelance.
+
+## Proyectos destacados
+
+### LBdesk · En producción, código privado
+Portal web para mesa de servicio que reúne en un solo lugar la búsqueda de usuarios en Active Directory y la gestión de tickets de GLPI.
+`Flask` `Active Directory` `GLPI`
+
+### [Nodara](https://nodara.danux.dev) · En producción, código privado
+Plataforma de educación para preparar la PAES.
+
+### [Postmortem.ai](https://github.com/LMerikov/postmortem-ai) · Código público
+Convierte logs en un postmortem estructurado, con cronología, causa raíz, impacto y tareas, exportable a PDF o Markdown.
+`Flask` `React` `Groq`
+
+### [Chatbot de soporte IA](https://github.com/LMerikov/chatbot-soporte-ia) · Código público
+Chatbot de soporte técnico con base de conocimiento propia, búsqueda difusa y caché de respuestas.
+`Flask` `OpenAI`
+
+## Tecnologías
+
+### Desarrollo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -26,7 +48,7 @@ Trabajo en soporte TI desde noviembre de 2021 y construyo aplicaciones completas
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
-## Soporte y ciberseguridad
+### Soporte y ciberseguridad
 
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square)
@@ -37,17 +59,6 @@ Trabajo en soporte TI desde noviembre de 2021 y construyo aplicaciones completas
 ![Nmap](https://img.shields.io/badge/Nmap-14181C?style=flat-square)
 ![Metasploit](https://img.shields.io/badge/Metasploit-14181C?style=flat-square)
 ![Nessus](https://img.shields.io/badge/Nessus_Essentials-14181C?style=flat-square)
-
----
-
-## Mis proyectos
-
-| Proyecto | Qué es | Estado |
-|---|---|---|
-| [**Postmortem.ai**](https://github.com/LMerikov/postmortem-ai) | Convierte logs en un postmortem estructurado (cronología, causa raíz, impacto y tareas) que se exporta a PDF o Markdown. Flask, React y Groq. | Código público |
-| [**Chatbot de soporte IA**](https://github.com/LMerikov/chatbot-soporte-ia) | Chatbot de soporte técnico con base de conocimiento propia, búsqueda difusa y caché. Flask y OpenAI. | Código público |
-| [**Nodara**](https://nodara.danux.dev) | Plataforma de educación para preparar la PAES. | En producción, código privado |
-| **LBdesk** | Portal web para mesa de servicio: busca usuarios en Active Directory y gestiona tickets de GLPI desde un solo lugar. Flask. | En producción, código privado |
 
 ## Formación
 
